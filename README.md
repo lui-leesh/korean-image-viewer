@@ -17,6 +17,7 @@ Windows 등 다른 환경에서 만든 한글 파일명도 `ㅎㅏㄴㄱㅡㄹ`�
 - JPG, PNG, BMP, TIF, HEIC 보기
 - 사진 한 장만 열어도 같은 폴더의 사진을 화살표 키로 넘겨 보기
 - 3초 / 5초 자동 슬라이드, 부드러운 화면 전환, 슬라이드 중 화면 꺼짐 방지
+- 슬라이드 중 마우스를 5초 동안 움직이지 않으면 커서 숨김
 - 전체 화면, 실제 크기 보기
 - 한국어 / English 메뉴 (설정에서 선택)
 
@@ -62,6 +63,7 @@ Korean file names appear as complete characters, never split apart, whether they
 - View JPG, PNG, BMP, TIF and HEIC images
 - Open one photo and browse the whole folder with the arrow keys
 - 3 or 5 second slideshow with soft transitions; the display stays awake
+- The pointer hides after 5 seconds without movement during a slideshow
 - Full screen and actual size
 - Korean / English menus (choose in Settings)
 
